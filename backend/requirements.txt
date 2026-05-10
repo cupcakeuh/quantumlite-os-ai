@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+scikit-fuzzy
+scikit-learn
+numba
+numpy
+motor

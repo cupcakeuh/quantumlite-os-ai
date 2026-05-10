@@ -1,0 +1,17 @@
+{
+  "cyber": {
+    "login_failures": 0.8,
+    "unusual_location": 0.9,
+    "payload_anomaly": 0.7
+  },
+  "health": {
+    "age_risk": 0.6,
+    "bmi_risk": 0.5,
+    "bp_anomaly": 0.8
+  },
+  "finance": {
+    "tx_amount_anomaly": 0.9,
+    "velocity_risk": 0.85,
+    "new_device": 1.0
+  }
+}
